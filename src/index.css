@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.todo-icon{
+    /*  */
+    stroke-width: 2.4;
+}
+.delete-icon{
+    cursor: pointer;
+}
