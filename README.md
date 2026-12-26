@@ -14,8 +14,9 @@ A simple and user-friendly To-Do List application built to help users manage the
 ## 🛠️ Technologies Used
 
 - HTML5
-- CSS3
+- Tailwind CSS
 - JavaScript
+- React.js
 
 ## 📂 Project Structure
 
